@@ -1,0 +1,3 @@
+Selamat pagi Kak/Bu HRD, perkenalkan saya Muhamad Falih Arkan, mahasiswa magang yang dijadwalkan mulai bulan Maret nanti.
+Sambil menunggu masa magang dimulai, saya sedang menyiapkan materi belajar agar bisa cepat menyesuaikan diri dengan tim. Kira-kira tech stack frontend utama yang digunakan di tim saat ini apa ya (misalnya React, Vue, Next.js, Laravel Blade, atau Tailwind)?
+Terima kasih sebelumnya atas informasinya.

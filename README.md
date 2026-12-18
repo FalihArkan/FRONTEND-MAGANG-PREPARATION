@@ -1,15 +1,3 @@
-HARI INI TANGGAL 18 DESEMBER 2026
-
-Saya memulai belajar menjadi frontend develop yang akan mulai magang dibulan maret nanti.
-
-hari ini saya belajar membuat folder dan membuat file index.html
-
-kemudian saya belajar push ke gihtub, mungkin baru belajar github.
-
-dulu pernah post repo di github tapi udah 2025, ini baru buka lagi github dan yaps bingung belum tau perintah e dll, tapi ini bakal kuusahain cihuy.
-
-seruu pokoknyaaa day 1 belajar frontend develop.
-
 # Frontend Magang Prep (Des 2026 – Feb 2027)
 
 Catatan progres belajar persiapan magang Frontend Developer (target mulai Maret 2027).
@@ -50,3 +38,17 @@ Catatan progres belajar persiapan magang Frontend Developer (target mulai Maret 
 
 - **Senin pagi, 21 Des 2026:** Kirim draf pesan tanya _tech stack_ ke mentor/HR tempat magang.
 - **Minggu 1 (21–27 Des 2026):** Mulai HTML semantik, Box Model, dan Flexbox (dengan analogi Auto Layout di Figma).
+
+## Catatan Diriku Sendiri
+
+HARI INI TANGGAL 18 DESEMBER 2026
+
+Saya memulai belajar menjadi frontend develop yang akan mulai magang dibulan maret nanti.
+
+hari ini saya belajar membuat folder dan membuat file index.html
+
+kemudian saya belajar push ke gihtub, mungkin baru belajar github.
+
+dulu pernah post repo di github tapi udah 2025, ini baru buka lagi github dan yaps bingung belum tau perintah e dll, tapi ini bakal kuusahain cihuy.
+
+seruu pokoknyaaa day 1 belajar frontend develop.
